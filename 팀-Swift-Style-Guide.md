@@ -178,3 +178,11 @@
 * // MARK: 연관된 코드 그룹핑, 해당 그룹에 대한 설명 명시 
 * // TODO: 추가적으로 할 일 명시
 * // FIXME: 수정해야할 것 명시
+
+
+### 참고
+* https://google.github.io/swift/﻿
+* https://github.com/raywenderlich/swift-style-guide﻿
+* https://github.com/StyleShare/swift-style-guide﻿
+* https://www.swift.org/documentation/api-design-guidelines/﻿
+
