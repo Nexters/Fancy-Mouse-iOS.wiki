@@ -75,10 +75,10 @@
   func didSelectName(namePicker: NamePickerViewController, name: String)
   func namePickerShouldReload() -> Bool
   ``` 
-* 리턴 타입이 없는 경우 () 대신 Voide 사용
+* 리턴 타입이 없는 경우 클로저는 () 대신 Void 사용, 함수는 생략
   ```swift
   // Good
-  func updateConstraintns() -> Void {
+  func updateConstraintns() {
     // ..
   }
 
